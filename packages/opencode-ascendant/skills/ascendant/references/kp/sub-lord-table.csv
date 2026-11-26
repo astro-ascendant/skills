@@ -169,8 +169,8 @@ No.,Sign,From (Deg/Min/Sec),To (Deg/Min/Sec),Sign Lord,Star Lord,Sub Lord
 168,Sagittarius,00°46'40",03°00'00",Jupiter,Ketu,Venus
 169,Sagittarius,03°00'00",03°40'00",Jupiter,Ketu,Sun
 170,Sagittarius,03°40'00",04°46'40",Jupiter,Ketu,Moon
-171,Sagittarius,04°46'40",05°53'20",Jupiter,Ketu,Mars
-172,Sagittarius,05°53'20",07°33'20",Jupiter,Ketu,Rahu
+171,Sagittarius,04°46'40",05°33'20",Jupiter,Ketu,Mars
+172,Sagittarius,05°33'20",07°33'20",Jupiter,Ketu,Rahu
 173,Sagittarius,07°33'20",09°20'00",Jupiter,Ketu,Jupiter
 174,Sagittarius,09°20'00",11°26'40",Jupiter,Ketu,Saturn
 175,Sagittarius,11°26'40",13°20'00",Jupiter,Ketu,Mercury
@@ -199,8 +199,8 @@ No.,Sign,From (Deg/Min/Sec),To (Deg/Min/Sec),Sign Lord,Star Lord,Sub Lord
 198,Capricorn,13°53'20",15°40'00",Saturn,Moon,Jupiter
 199,Capricorn,15°40'00",17°46'40",Saturn,Moon,Saturn
 200,Capricorn,17°46'40",19°40'00",Saturn,Moon,Mercury
-201,Capricorn,19°40'00",20°46'40",Saturn,Moon,Ketu
-202,Capricorn,20°46'40",22°40'00",Saturn,Moon,Venus
+201,Capricorn,19°40'00",20°26'40",Saturn,Moon,Ketu
+202,Capricorn,20°26'40",22°40'00",Saturn,Moon,Venus
 203,Capricorn,22°40'00",23°20'00",Saturn,Moon,Sun
 204,Capricorn,23°20'00",24°06'40",Saturn,Mars,Mars
 205,Capricorn,24°06'40",26°06'40",Saturn,Mars,Rahu
@@ -210,8 +210,8 @@ No.,Sign,From (Deg/Min/Sec),To (Deg/Min/Sec),Sign Lord,Star Lord,Sub Lord
 209,Aquarius,01°53'20",02°40'00",Saturn,Mars,Ketu
 210,Aquarius,02°40'00",04°53'20",Saturn,Mars,Venus
 211,Aquarius,04°53'20",05°33'20",Saturn,Mars,Sun
-212,Aquarius,05°33'20",06°40'20",Saturn,Mars,Moon
-213,Aquarius,06°40'20",08°40'00",Saturn,Rahu,Rahu
+212,Aquarius,05°33'20",06°40'00",Saturn,Mars,Moon
+213,Aquarius,06°40'00",08°40'00",Saturn,Rahu,Rahu
 214,Aquarius,08°40'00",10°26'40",Saturn,Rahu,Jupiter
 215,Aquarius,10°26'40",12°33'20",Saturn,Rahu,Saturn
 216,Aquarius,12°33'20",14°26'40",Saturn,Rahu,Mercury
